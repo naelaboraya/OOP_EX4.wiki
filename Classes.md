@@ -1,4 +1,6 @@
 ## In this project we have implemented several classes : </br>
+In the GraphPack package we used our graph classes from previous project
+
  - Agent : This class is used to represent the agents on the graph </br>
    - change_vals : this function reads from json and converts to values to the object.</br>
    - set_next : this function sets the next node destination .</br>
