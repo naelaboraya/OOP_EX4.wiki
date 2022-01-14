@@ -20,8 +20,5 @@
 
 ## Screen recordings</br>
 
-- Running the game : </br>
-
-  https://user-images.githubusercontent.com/94143804/149577590-05ad41d9-6319-42a4-9c74-d208cf42309b.mp4
 
 
